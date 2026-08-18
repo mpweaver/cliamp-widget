@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "user.media-controls",
+  "name": "CLIamp Media Controls",
+  "version": "1.0.0",
+  "author": "Mark Weaver",
+  "description": "CLIamp previous, play/pause, and next controls with now-playing tooltips",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "MediaControls.qml"
+  },
+  "barWidget": {
+    "displayName": "CLIamp Media Controls",
+    "description": "Control CLIamp from the bar",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
